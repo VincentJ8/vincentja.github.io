@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>FC Barcelona Jersey</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,10 +14,12 @@
 
         
         <h1>Classic Football Jerseys</h1>
-        <button class = "menuButton">&equiv;</button>
+        <button class="menuButton" onclick="togglemenu()">&equiv;</button>
+        <input id="search" type="text" placeholder="Search...">
         <nav>
             <a href="./">HOME</a>
             <a href="#contact">CONTACT</a>
+            <a href="about.html">ABOUT</a>
 
 
 
@@ -32,7 +34,7 @@
     </header>
 
     <main >
-        <div class="content">
+        
             <div class="card-barcelona">
                 <div class="imgBox">
                     <img src="images/Image.jpg" alt="">
@@ -41,7 +43,7 @@
                     <h3>FC Barcelona (Hemma)</h3>
                     <p class="price">Pris <strong>560 kr</strong></p>
                     <div class="button-group">
-                        <button class="button buy" onclick="window.location.href='mailto:info@example.com?subject=Buy%20Barcelona%20shirt'">Buy now</button>
+                        <button class="button buy">Buy now</button>
                         <button class="button" onclick="window.location.href='index.html'">Go back</button>
                     </div>
                 </div> 
@@ -53,9 +55,31 @@
                 <h1>Beskrivning</h1>
                 <p>Ikonisk hemmatröja från Barcelonas legendariska säsong 2010/11. Klassiska blå-röda ränder med tidlös design, buren under en av klubbens mest dominanta perioder. Ett måste för samlare och fans av tiki-taka-eran.</p>
                 <h2>Storleks Guide</h2>
-                <p>Tröjan har en normal passform. Storlek S passar bröstmått ca 88–96 cm och har en längd på cirka 69 cm. Storlek M passar bröstmått ca 96–104 cm med en längd på cirka 72 cm. Storlek L passar bröstmått ca 104–112 cm och har en längd på cirka 75 cm. Storlek XL passar bröstmått ca 112–120 cm med en längd på cirka 78 cm. Storlek XXL passar bröstmått ca 120–128 cm och har en längd på cirka 81 cm.</p>
+                <p>Tröjan har en normal passform. Storlek S passar bröstmått ca 88-96 cm och har en längd på cirka 69 cm. Storlek M passar bröstmått ca 96-104 cm med en längd på cirka 72 cm. Storlek L passar bröstmått ca 104-112 cm och har en längd på cirka 75 cm. Storlek XL passar bröstmått ca 112-120 cm med en längd på cirka 78 cm. Storlek XXL passar bröstmått ca 120-128 cm och har en längd på cirka 81 cm.</p>
+                <label>Storlek</label>
+
+                <select>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          </select>
+
+          <label>Spelare</label>
+
+         <select>
+        <option>Ingen spelare</option>
+        <option>Messi 10</option>
+        <option>Xavi 6</option>
+        <option>Iniesta 8</option>
+        <option>Villa 7</option>
+        <option>Puyol 5</option>
+        </select>
+        
             </div>
         </div>
+
+       
 
         <div class="video">
 
@@ -87,6 +111,11 @@
 
     </footer>
 
+    <script>
+function togglemenu(){
+    document.querySelector("nav").classList.toggle("hidden");
+}
+</script>
    
      
     

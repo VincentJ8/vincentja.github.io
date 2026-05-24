@@ -95,8 +95,8 @@ img{
     background: #111;
     color: #fff;
     font-weight: 600;
-    cursor: pointer;
-    transition: transform 0.2s ease, background 0.2s ease;
+    
+    
 }
 
 .button:hover {
@@ -124,7 +124,7 @@ img{
     
     display:grid;
     grid-template-rows: 1fr auto;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 8px rgba(19, 7, 7, 0.1); 
     border-radius: 10px;
     background: white;
     padding: 10px;
@@ -146,6 +146,7 @@ img{
 .card_Acmilan{
     display:grid;
     grid-template-rows: 1fr auto;
+    
 
 
 }
@@ -202,7 +203,20 @@ h1 {
     bottom: 10px;
 }
 
-#search {
+#search {                        
     position: relative;
     bottom: 20px;
+}
+
+select{
+    padding:10px;
+    border-radius:10px;
+    width:200px;
+    
+}
+
+label{
+    display:block;
+    margin-top:20px;
+    margin-bottom:10px;
 }

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Classic Football Jerseys</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <h1>Classic Football Jerseys</h1>
+        <h1>Classic Football Jerseys</h1> 
         <button class="menuButton" onclick="togglemenu()">&equiv;</button>
         
         
@@ -129,7 +129,7 @@
         </div>
          <div class="card">
             <div class="imgBox">
-                <img src="images/Image (8).jpg"">
+                <img src="images/Image (8).jpg">
             </div>  
             <div class="text">
                 <h3>Nederländerna (Hemma) 1995</h3>
@@ -153,6 +153,7 @@
             <h5>Phone +46 70 123 45 67 Monday-Friday, 09:00-17:00</h5>
             <h6>Location Halmstad, Sweden</h6>
             <a href="#top">&UpArrow;</a>
+            <p>&copy; 2026 Classic Football Jerseys Collection. All rights reserved.</p>
     
         </div>
 
@@ -170,25 +171,15 @@
    
      
     
-    <script>
-        const search = document.getElementById('search');
-        const cards = document.querySelectorAll('.card');
-        search.addEventListener('input', function() {
-            const query = this.value.toLowerCase();
-            cards.forEach(card => {
-                if (card.textContent.toLowerCase().includes(query)) {
-                    card.style.display = '';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
-    </script>
-</body>
 
-<script>
+    <script>
     function toggleMenu(){
     document.querySelector("nav").classList.toggle("hidden");
     }
 </script>
+
+<script src="main.js"></script>
+</body>
+
+
 </html>

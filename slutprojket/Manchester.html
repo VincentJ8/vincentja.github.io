@@ -3,17 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Manchester United</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
         <h1>Classic Football Jerseys</h1>
+         <button class="menuButton" onclick="togglemenu()">&equiv;</button>
+        <input id="search" type="text" placeholder="Search...">
          
         <nav>
             <a href="./">HOME</a>
             <a href="#contact">CONTACT</a>
+            <a href="about.html">ABOUT</a>
 
 
 
@@ -35,7 +38,10 @@
             <div class="text">
                 <h3>FC Barcelona (Hemma)</h3>
                 <p><i>Pris 560kr</i></p>
+                <button class="button buy">Buy now</button>
                    <button class="button" onclick="window.location.href='index.html'"> tillbaka</button>
+                   
+                   
                    
             </div> 
 
@@ -47,6 +53,27 @@
             <p>Klassisk hemmatröja från Manchester Uniteds ikoniska säsong 2007/08. En tidlös design från ett historiskt år där klubben dominerade både i England och Europa. Ett självklart val för fans och samlare.</p>
             <h2>Storleks Guide</h2>
             <p>Tröjan har en normal passform. Storlek S passar bröstmått ca 88-96 cm och har en längd på cirka 69 cm. Storlek M passar bröstmått ca 96-104 cm med en längd på cirka 72 cm. Storlek L passar bröstmått ca 104–112 cm och har en längd på cirka 75 cm. Storlek XL passar bröstmått ca 112–120 cm med en längd på cirka 78 cm. Storlek XXL passar bröstmått ca 120–128 cm och har en längd på cirka 81 cm.</p>
+            
+            <label>Storlek</label>
+
+
+        <select>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          </select>
+
+          <label>Spelare</label>
+
+         <select>
+         <option>Ingen spelare</option>
+         <option>Ronaldo 7</option>
+         <option>Rooney 10</option>
+         <option>Tevez 32</option>
+         <option>Giggs 11</option>
+         <option>Scholes 18</option>
+         </select>
         </div>
 
          <div class="video">
@@ -77,6 +104,12 @@
 
 
     </footer>
+
+    <script>
+function togglemenu(){
+    document.querySelector("nav").classList.toggle("hidden");
+}
+</script>
 
     
 
